@@ -2,6 +2,6 @@
 
 Aspiring Data Analyst | SQL | Excel | Power BI | Tableau | Python | R
 
-📄 [View My Resume](resume.pdf)
+📄 [View My Resume](my%20resume.pdf)
 
-📥 [Download My Resume](resume.pdf)
+📥 [Download My Resume](my%20resume.pdf)
